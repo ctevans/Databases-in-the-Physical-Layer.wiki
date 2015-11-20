@@ -1,3 +1,5 @@
+Using the sample input file!
+
 amazon,1
 
 com,1
