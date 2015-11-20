@@ -1,4 +1,4 @@
-Using the sample input file!
+Using the sample input file 10.txt
 
 amazon,1
 
