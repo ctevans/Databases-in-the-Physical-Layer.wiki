@@ -1,4 +1,4 @@
-Given the sample input file:
+Using the sample input file 10.txt
 
 4.0,1
 
