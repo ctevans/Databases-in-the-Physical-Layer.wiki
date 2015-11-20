@@ -1,4 +1,4 @@
-Given the sample input 
+Using the sample input file 10.txt
 
 periwinkle,1
 dartmouth,1
